@@ -812,10 +812,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@less/test-data@npm:4.9.1":
-  version: 4.9.1
-  resolution: "@less/test-data@npm:4.9.1"
-  checksum: 10/a608bfd2c42fb14575a62e428cbb5e1c0371d0c912042d78562d9e97779df8924f0966261c7ac660f6bf94f6c5156804c44d44f0a532fc59e90c7640ce332d83
+"@less/test-data@npm:4.10.0":
+  version: 4.10.0
+  resolution: "@less/test-data@npm:4.10.0"
+  checksum: 10/18f72dd8737e4285a55204df46e6070062765fd4d4f4098b607b06459f2f5ce0f149378d2cc20bf149a42bae6271321aa549ec85ef9fa1207028f6b9598fb0ca
   languageName: node
   linkType: hard
 
@@ -3277,7 +3277,7 @@ __metadata:
     "@fisker/markdownlint-cli2-config": "npm:0.1.0"
     "@fisker/prettier-config": "npm:6.0.1"
     "@fisker/release-it-config": "npm:6.0.2"
-    "@less/test-data": "npm:4.9.1"
+    "@less/test-data": "npm:4.10.0"
     c8: "npm:12.0.0"
     del-cli: "npm:8.0.1"
     eslint: "npm:10.14.0"
